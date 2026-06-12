@@ -1,0 +1,48 @@
+# > Longbridge 长桥
+DOMAIN-SUFFIX,longbridge.com
+DOMAIN-SUFFIX,longbridge.cn
+DOMAIN,open.longbridge.com
+DOMAIN,openapi.longbridge.com
+DOMAIN,openapi.longbridge.cn
+DOMAIN,openapi-quote.longbridge.com
+DOMAIN,openapi-quote.longbridge.cn
+DOMAIN,openapi-trade.longbridge.com
+DOMAIN,openapi-trade.longbridge.cn
+DOMAIN,longbridge.github.io
+DOMAIN-KEYWORD,longbridge
+
+# > Futu 富途
+DOMAIN-SUFFIX,futunn.com
+DOMAIN-SUFFIX,futunn.hk
+DOMAIN,openapi.futunn.com
+DOMAIN,openapi.futunn.hk
+DOMAIN,quoteapi.futunn.com
+DOMAIN,tradeapi.futunn.com
+DOMAIN,docs.futunn.com
+DOMAIN-KEYWORD,futu
+
+# > Tiger 老虎证券
+DOMAIN-SUFFIX,tigerfintech.com
+DOMAIN-SUFFIX,tigerbrokers.com
+DOMAIN,openapi.tigerfintech.com
+DOMAIN,openapi.tigerbrokers.com
+DOMAIN,quote.tigerfintech.com
+DOMAIN,trade.tigerfintech.com
+DOMAIN,docs.tigerfintech.com
+DOMAIN-KEYWORD,tiger
+
+# > Interactive Brokers (盈透 IBKR)
+DOMAIN-SUFFIX,interactivebrokers.com
+DOMAIN-SUFFIX,ibkr.com
+DOMAIN,api.ibkr.com
+DOMAIN,gw.interactivebrokers.com
+DOMAIN,brokerage.interactivebrokers.com
+DOMAIN-KEYWORD,ibkr
+
+# > Snowball 雪盈证券
+DOMAIN-SUFFIX,snowballfin.com
+DOMAIN,snowballfin.com
+DOMAIN,api.snowballfin.com
+DOMAIN,quote.snowballfin.com
+DOMAIN,trade.snowballfin.com
+DOMAIN-KEYWORD,snowball
